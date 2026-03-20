@@ -2,12 +2,13 @@ public class Aritmatika {
     public void hitungPenjumlahan(int a, int b) {
         int nilai = a + b;
         System.out.println("nilai penjumlahan adalah : " + nilai);
-        hitungPerkalian(nilai, b);
+        //hitungPerkalian(nilai, b);
     }
 
     public static void hitungPerkalian(int a, int b) {
         int nilai = a * b;
         System.out.println("nilai perkalian adalah : " + nilai);
+        //hitungPenjumlamlahan(a,b);
     }
 
     public static void hitungPengurangan(int a, int b) {
