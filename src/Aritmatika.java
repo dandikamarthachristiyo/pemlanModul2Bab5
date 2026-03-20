@@ -15,4 +15,10 @@ public class Aritmatika {
         int nilai = a - b;
         System.out.println("nilai pengurangan adalah : " + nilai);
     }
+
+    public double hitungPembagian(String nil, String nil2) {
+        double a = Double.parseDouble(nil);
+        double b = Double.parseDouble(nil2);
+        return a / b;
+    }
 }

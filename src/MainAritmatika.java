@@ -24,9 +24,16 @@ public class MainAritmatika {
         int value1 = in.nextInt();
         System.out.print("masukkan nilai 2 : ");
         int value2 = in.nextInt();
+        in.nextLine();
 
         // memanggil method NONstatic harus melalui objek
         Aritmatika a = new Aritmatika();
         a.hitungPenjumlahan(value1, value2);
+        System.out.println();
+        System.out.print("Masukkan nilai 1 :");
+        String angka1 = in.nextLine();
+        System.out.print("Masukkan nilai 2 :");
+        String angka2 = in.nextLine();
+        System.out.println("nilai pembagian adalah : " + a.hitungPembagian(angka1, angka2));
     }
 }
