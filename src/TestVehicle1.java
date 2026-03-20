@@ -12,5 +12,7 @@ public class TestVehicle1 {
         System.out.println("Add box #5 (300kg) : " + vehicle.addBox(300));
 
         System.out.println("Vehicle load is " + vehicle.getLoad() + "kg");
+
+        System.out.println(vehicle.getMaxLoad());
     }
 }
